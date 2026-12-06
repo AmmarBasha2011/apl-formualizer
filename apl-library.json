@@ -1,0 +1,20 @@
+{
+  "name": "formualizer",
+  "package": "formualizer",
+  "version": "1.0.0",
+  "title": "مكتبة formualizer — مكتبة formualizer للغة APL للغة APL",
+  "description": "مكتبة formualizer للغة APL. كلمات عربية للغة APL تلف حزمة formualizer.",
+  "entry": "formualizer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "formualizer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "formualizer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-formualizer"
+}

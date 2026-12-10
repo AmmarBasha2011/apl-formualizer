@@ -3,7 +3,7 @@
  "package": "formualizer",
  "version": "1.0.0",
  "title": "مكتبة formualizer للغة APL",
- "description": "مكتبة formualizer للغة APL. كلمات عربية للغة APL تلف حزمة formualizer.",
+ "description": "محرّك جداول حسابية قابل للتضمين بأسماء عربية: تحليل الصيغ وتتبّع الاعتماديات.",
  "entry": "formualizer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
